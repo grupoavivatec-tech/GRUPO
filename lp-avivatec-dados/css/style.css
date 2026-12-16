@@ -218,6 +218,10 @@ a{color:inherit}
 #rd-form#rd-form .error,#rd-form#rd-form label.error,#rd-form#rd-form [class*="error"]{color:#b3261e!important;font-size:12px!important}
 #rd-form#rd-form .bricks--column > div,#rd-form#rd-form .rd-column > div{background:transparent!important;background-color:transparent!important;padding:0!important;border:0!important}
 #rd-form#rd-form select.bricks-form__input{border:1px solid var(--ui-500)!important;background-color:var(--white)!important;color:var(--black)!important}
+#rd-form#rd-form .phone-input-group{display:flex!important;align-items:stretch!important;gap:0!important}
+#rd-form#rd-form .phone-input-group .select2-container{width:64px!important;min-width:64px!important;flex:none!important;margin:0!important;float:none!important}
+#rd-form#rd-form .phone-input-group .select2-choice{height:52px!important;display:flex!important;align-items:center!important;border:1px solid var(--ui-500)!important;border-right:0!important;border-radius:0!important;background:var(--white)!important;box-shadow:none!important;padding:0 10px!important}
+#rd-form#rd-form .phone-input-group input{flex:1 1 auto!important;width:auto!important}
 @media(min-width:1001px){.formcard{position:sticky;top:84px}}
 @media(max-width:1000px){.formcard{padding:24px 18px}}
 @media(max-width:480px){

@@ -3,11 +3,11 @@
    Tokens copiados da página de referência /agentes-ia/
    ========================================================= */
 
-@font-face{font-family:"Ember Modern Display";src:url("../fonts/EmberModernDisplay-Regular.woff2") format("woff2"),url("https://www.avivatec.com.br/agentes-ia/fonts/EmberModernDisplay-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Ember Modern Display";src:url("../fonts/EmberModernDisplay-Medium.woff2") format("woff2"),url("https://www.avivatec.com.br/agentes-ia/fonts/EmberModernDisplay-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:"Ember Modern Text";src:url("../fonts/EmberModernText-Regular.woff2") format("woff2"),url("https://www.avivatec.com.br/agentes-ia/fonts/EmberModernText-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Ember Modern Text";src:url("../fonts/EmberModernText-Medium.woff2") format("woff2"),url("https://www.avivatec.com.br/agentes-ia/fonts/EmberModernText-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:"Ember Modern Semi Mono";src:url("../fonts/EmberModernSemiMono-Regular.woff2") format("woff2"),url("https://www.avivatec.com.br/agentes-ia/fonts/EmberModernSemiMono-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Ember Modern Display";src:url("../fonts/EmberModernDisplay-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Ember Modern Display";src:url("../fonts/EmberModernDisplay-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Ember Modern Text";src:url("../fonts/EmberModernText-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Ember Modern Text";src:url("../fonts/EmberModernText-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Ember Modern Semi Mono";src:url("../fonts/EmberModernSemiMono-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
 
 :root{
   --white:#FFFFFF;
